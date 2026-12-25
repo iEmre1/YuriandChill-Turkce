@@ -1,0 +1,30 @@
+
+=== CREDITS:
+
+-Chronos, Yagamirai (u/chronoshag, u/yagamirai10):
+
+  The Mood Pose Tool v1.1.1
+
+-bronya_rand / Hanaka (https://github.com/Bronya-Rand/DDLCModTemplate2.0)
+
+  This mod was made possible by bronya_rand's DDLC Mod Template 2.0: https://github.com/Bronya-Rand/DDLCModTemplate2.0
+
+-Ezfi (u/ezfi)
+
+  Base Natsuki Sprite
+
+-Nuxill (Nuxill#7870)
+
+  Living Room Background
+
+-DokiModding Archive (https://sites.google.com/view/dokimodding-archive/home)
+
+  Clubroom Dusk - Goro Akechi
+
+-Doki Doki Summertime
+
+  Backgrounds, CG and character art - Doki Doki Summertime team
+
+-Edited backgrounds: pen table living room, Yuri's room, labeled pens close-up (edited from existing backgrounds)
+
+Doki Doki Literature Club (c) 2017 Team Salvato. Bu mod Team Salvato ile bağlantılı değildir.

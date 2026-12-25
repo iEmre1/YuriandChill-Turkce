@@ -1,0 +1,21 @@
+
+
+
+
+
+	1. Adım:
+	
+	 - http://ddlc.moe/ adresinden veya Steam'den DDLC'yi indirin.
+
+	2. Adım:
+
+	 - DDLC'nin kurulu olduğu klasörü açın ve ZIP içindeki tüm dosyaları klasörün içine taşıyın.
+   (Orijinal DDLC'ye dönmek isterseniz Steam'de: Özellikler > Yüklü Dosyalar > Oyun dosyalarının bütünlüğünü doğrula.)
+
+	3. Adım:
+
+	 - Sorulduğu zaman "Hedefteki dosyaları değiştir" deyin.
+
+	4. Adım:
+
+	 - Klasörün içinde bulunan "DDLC.exe" ile ya da Steam'den DDLC'yi başlatarak oyunu çalıştırın. 

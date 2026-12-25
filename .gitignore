@@ -1,0 +1,12 @@
+# DDLC'nin kendi arsivleri (Team Salvato) ve Ren'Py'nin urettigi dosyalar depoya girmez.
+*.rpa
+*.rpyc
+*.rpymc
+*.pyc
+__pycache__/
+game/cache/
+game/saves/
+log.txt
+traceback.txt
+errors.txt
+lint.txt
